@@ -1,0 +1,56 @@
+# Synthetic scanned/OCR'd media notes. No real patient data.
+# Records are separated by a line of "===". Each block has a small header
+# (key: value) followed by the free-text body.
+
+=== RECORD ===
+MRN: 000123
+Patient: John Smith
+Date: 15 Jun 2024
+Type: imaging_note
+Title: Chest X-Ray (PA and Lateral)
+CXR PA and lateral views. The lungs are clear without focal consolidation,
+effusion, or pneumothorax. Cardiac silhouette mildly enlarged. Stable
+post-PCI appearance. No acute cardiopulmonary process. Impression: mild
+cardiomegaly, otherwise unremarkable.
+
+=== RECORD ===
+MRN: MRN-000456
+Patient: Maria Garcia
+Date: 03/18/2024
+Type: imaging_note
+Title: Retinal OCT Imaging
+Optical coherence tomography of both eyes. Mild thickening consistent with
+early diabetic changes. No definite macular edema. Recommend continued
+glycemic optimization and annual follow-up imaging.
+
+=== RECORD ===
+MRN: 789
+Patient: Robert Lee
+Date: 2024-03-03
+Type: radiology_note
+Title: CT Chest with Contrast
+CT chest demonstrates resolving right lower lobe consolidation consistent with
+treated pneumonia. Incidental 6 mm noncalcified nodule in the right upper lobe.
+Flagged for follow-up: recommend surveillance CT in 6 months per Fleischner
+criteria. No pleural effusion.
+
+=== RECORD ===
+MRN: 000321
+Patient: Jane Doe
+Date: April 9, 2024
+Type: discharge_summary
+Title: Emergency Department Note
+Adult patient presenting with dysuria and urinary frequency. Urinalysis
+suggestive of urinary tract infection. Chief concern: burning on urination for
+3 days. Prescribed a course of nitrofurantoin. Advised to increase fluids and
+return if symptoms worsen or fever develops.
+
+=== RECORD ===
+MRN: 001010
+Patient: Ahmed Khan
+Date: 2024/05/20
+Type: imaging_note
+Title: PET-CT Whole Body
+FDG PET-CT shows hypermetabolic rectal mass with regional lymph node uptake.
+No definite distant metastatic disease. Findings consistent with known
+colorectal primary. Correlate with tissue diagnosis and staging.

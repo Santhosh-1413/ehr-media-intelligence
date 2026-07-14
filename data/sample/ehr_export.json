@@ -1,0 +1,85 @@
+{
+  "_comment": "SYNTHETIC data for the assessment. No real patient information. Deliberately messy: mixed date formats, duplicate records, inconsistent/conflicting MRNs, missing fields, and varied gender codes.",
+  "records": [
+    {
+      "mrn": "MRN-000123",
+      "patient_name": "John A. Smith",
+      "dob": "06/15/1968",
+      "sex": "M",
+      "document_type": "discharge_summary",
+      "title": "Discharge Summary - Cardiology",
+      "document_date": "2024-03-02",
+      "body": "68 y/o male admitted for NSTEMI. Underwent successful PCI with drug-eluting stent to the LAD. Chief concern on admission: intermittent chest pain and dyspnea on exertion. Discharged on dual antiplatelet therapy, high-intensity statin, and beta-blocker. Follow up with cardiology in 2 weeks. Ejection fraction 45%."
+    },
+    {
+      "mrn": "000123",
+      "patient_name": "John A. Smith",
+      "dob": "1968-06-15",
+      "sex": "Male",
+      "document_type": "discharge_summary",
+      "title": "Discharge Summary - Cardiology",
+      "document_date": "2024-03-02",
+      "body": "68 y/o male admitted for NSTEMI. Underwent successful PCI with drug-eluting stent to the LAD. Chief concern on admission: intermittent chest pain and dyspnea on exertion. Discharged on dual antiplatelet therapy, high-intensity statin, and beta-blocker. Follow up with cardiology in 2 weeks. Ejection fraction 45%."
+    },
+    {
+      "mrn": "456",
+      "patient_name": "Maria Garcia",
+      "dob": "11/05/1975",
+      "sex": "F",
+      "document_type": "progress_note",
+      "title": "Endocrinology Progress Note",
+      "document_date": "2024/01/12",
+      "body": "45 y/o female with type 2 diabetes mellitus, reviewing glycemic control. A1c trending up. Reports polyuria and fatigue. Plan: increase metformin, add SGLT2 inhibitor, reinforce lifestyle modification."
+    },
+    {
+      "mrn": "MRN-000456",
+      "patient_name": "Maria Garcia",
+      "dob": "1975-11-05",
+      "sex": "female",
+      "document_type": "consult_note",
+      "title": "Ophthalmology Consult",
+      "document_date": "February 3, 2024",
+      "body": "Diabetic retinopathy screening. Mild non-proliferative diabetic retinopathy noted in both eyes. No macular edema. Recommend annual dilated exam and optimization of glycemic control."
+    },
+    {
+      "mrn": "000999",
+      "patient_name": "Maria Garcia",
+      "dob": "1975-11-05",
+      "sex": "",
+      "document_type": "telephone_note",
+      "title": "Nurse Telephone Encounter",
+      "document_date": "15 Feb 2024",
+      "body": "Patient called reporting mild hypoglycemia symptoms in the afternoon. Advised on snack timing and to monitor glucose. No acute distress."
+    },
+    {
+      "mrn": "MRN-000789",
+      "patient_name": "Robert Lee",
+      "dob": "1990-07-22",
+      "sex": "M",
+      "document_type": "discharge_summary",
+      "title": "Discharge Summary - Pulmonology",
+      "document_date": "March 2, 2024",
+      "body": "34 y/o male admitted for community-acquired pneumonia. Chief concern: fever, productive cough, and pleuritic chest pain. Treated with IV antibiotics, transitioned to oral. Improving. Flagged: incidental 6 mm pulmonary nodule on CT, recommend follow-up imaging in 6 months."
+    },
+    {
+      "mrn": "789",
+      "patient_name": "Robert Lee",
+      "dob": "1991-07-22",
+      "sex": null,
+      "document_type": "progress_note",
+      "title": "Pulmonology Progress Note",
+      "document_date": "20240304",
+      "body": "Day 2 of admission. Afebrile. Oxygen saturation improved to 96% on room air. Cough decreasing. Continue current management."
+    },
+    {
+      "mrn": "MRN-001010",
+      "patient_name": "Ahmed Khan",
+      "dob": "March 30, 1959",
+      "sex": "Male",
+      "document_type": "oncology_note",
+      "title": "Oncology Consultation",
+      "document_date": "2024-05-18",
+      "body": "65 y/o male referred for newly diagnosed colorectal adenocarcinoma. Chief concern: rectal bleeding and weight loss over 3 months. Staging workup in progress. Discussed treatment options including neoadjuvant chemoradiation."
+    }
+  ]
+}

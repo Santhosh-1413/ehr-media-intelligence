@@ -1,0 +1,17 @@
+mrn,patient_name,dob,sex,panel,collected,test,value,unit,flag
+MRN-000123,John A. Smith,06/15/1968,M,Lipid Panel,02/28/2024,Total Cholesterol,244,mg/dL,H
+MRN-000123,John A. Smith,06/15/1968,M,Lipid Panel,02/28/2024,LDL,168,mg/dL,H
+MRN-000123,John A. Smith,06/15/1968,M,Lipid Panel,02/28/2024,HDL,38,mg/dL,L
+MRN-000123,John A. Smith,06/15/1968,M,Lipid Panel,02/28/2024,Triglycerides,190,mg/dL,H
+000456,Maria Garcia,1975-11-05,female,Comprehensive Metabolic Panel,01/10/2024,Glucose,168,mg/dL,H
+000456,Maria Garcia,1975-11-05,female,Comprehensive Metabolic Panel,01/10/2024,HbA1c,8.4,%,H
+000456,Maria Garcia,1975-11-05,female,Comprehensive Metabolic Panel,01/10/2024,Creatinine,0.9,mg/dL,
+000456,Maria Garcia,1975-11-05,female,Comprehensive Metabolic Panel,01/10/2024,Sodium,139,mmol/L,
+789,Robert Lee,1990-07-22,M,Complete Blood Count,03/01/2024,WBC,14.2,10^3/uL,H
+789,Robert Lee,1990-07-22,M,Complete Blood Count,03/01/2024,Hemoglobin,13.9,g/dL,
+789,Robert Lee,1990-07-22,M,Complete Blood Count,03/01/2024,Platelets,265,10^3/uL,
+000321,Jane Doe,,,Urinalysis,04/09/2024,Protein,Trace,,
+000321,Jane Doe,,,Urinalysis,04/09/2024,Leukocyte Esterase,Positive,,A
+000321,Jane Doe,,,Urinalysis,04/09/2024,Nitrites,Positive,,A
+MRN-001010,Ahmed Khan,03/30/1959,Male,Tumor Markers,05/15/2024,CEA,12.5,ng/mL,H
+MRN-001010,Ahmed Khan,03/30/1959,Male,Tumor Markers,05/15/2024,Hemoglobin,10.8,g/dL,L
